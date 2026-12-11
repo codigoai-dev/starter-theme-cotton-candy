@@ -1,8 +1,10 @@
-# Cotton Candy starter theme
+# Cotton Candy — Free Pastel pink CSS theme & UI kit
 
-Soft mint and candy-pink surfaces, flowing accents and elegant typography.
+A free pastel pink CSS theme & UI kit in HTML, CSS and JavaScript. Soft mint and candy-pink surfaces, flowing accents and elegant typography. Light and dark modes are included.
 
-A lightweight HTML, CSS, and JavaScript theme by CodigoAi.
+[Free pastel pink CSS theme & UI kit: live preview and components](https://codigoai.dev/library/themes/cotton-candy).
+
+Related: [Tarifa theme](https://github.com/codigoai-dev/starter-theme-tarifa) · [Coffee theme](https://github.com/codigoai-dev/starter-theme-coffee) · [Glass theme](https://github.com/codigoai-dev/starter-theme-glass) · [All website themes](https://codigoai.dev/library/themes).
 
 ## Installation
 
